@@ -1,0 +1,9 @@
+package:
+  name: verify-go-crypto
+  dependencies:
+    - console
+    - effect
+    - go-crypto
+    - prelude
+  run:
+    main: Verify.GoCrypto

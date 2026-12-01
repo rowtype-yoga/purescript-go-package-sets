@@ -1,3 +1,4 @@
 .spago/
 output/
 spago.lock
+verify-go-csv.csv

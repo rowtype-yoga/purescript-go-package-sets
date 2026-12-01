@@ -1,0 +1,11 @@
+package:
+  name: verify-go-csv
+  dependencies:
+    - console
+    - effect
+    - either
+    - go-csv
+    - go-os
+    - prelude
+  run:
+    main: Verify.GoCsv
