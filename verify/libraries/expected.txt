@@ -1,0 +1,27 @@
+profunctor-lenses: "PureScript" { name: "PureScript", year: 2026 } [10,20,30]
+quickcheck: 100 [6,3,4,5,4]
+these: Go 2009
+filterable: { left: ["a","b"], right: [1,2] }
+graphs: ["app","lib","prelude"]
+precise: (Just "0.3")
+bigints: 1267650600228229401496703205376
+fixed-precision: (Just "3.75")
+pathy: /src/Main.purs
+colors: #03cdff
+matryoshka: 6
+run: (Tuple 40 40)
+interpolate: PureScript 15 on Go
+yoga-format: PureScript on Go
+typelevel-lists: true
+convertable-options: hello, Go
+css: (Just "body { color: hsl(191.92, 100.0%, 30.59%) }\n")
+monad-loops: 128
+Checking 'Reflexivity' law for Eq
+1000/1000 test(s) passed.
+Checking 'Symmetry' law for Eq
+1000/1000 test(s) passed.
+Checking 'Transitivity' law for Eq
+1000/1000 test(s) passed.
+Checking 'Negation' law for Eq
+1000/1000 test(s) passed.
+coroutines and aff-coroutines: [1,2,3]

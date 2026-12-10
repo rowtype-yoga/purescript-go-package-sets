@@ -1,0 +1,41 @@
+package:
+  name: verify-libraries
+  description: More registry libraries (optics, testing, data, recursion, effects, type-level), compiled to Go and run
+  dependencies:
+    - aff
+    - aff-coroutines
+    - arrays
+    - bigints
+    - colors
+    - console
+    - convertable-options
+    - coroutines
+    - css
+    - effect
+    - either
+    - filterable
+    - fixed-precision
+    - fixed-points
+    - foldable-traversable
+    - freet
+    - graphs
+    - interpolate
+    - lcg
+    - lists
+    - matryoshka
+    - maybe
+    - monad-loops
+    - ordered-collections
+    - pathy
+    - precise
+    - prelude
+    - profunctor-lenses
+    - quickcheck
+    - quickcheck-laws
+    - run
+    - these
+    - tuples
+    - typelevel-lists
+    - yoga-format
+  run:
+    main: Verify.Libraries

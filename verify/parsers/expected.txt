@@ -1,0 +1,5 @@
+parsing: (Right [1,2,3])
+string-parsers: (Right ["go","purs"])
+language-cst-parser: 2 declarations
+dodo-printer: go:
+  build
