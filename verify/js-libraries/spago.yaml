@@ -1,0 +1,21 @@
+package:
+  name: verify-js-libraries
+  description: Registry libraries with JavaScript foreign imports that googoo implements in Go, compiled to Go and run
+  dependencies:
+    - console
+    - debug
+    - effect
+    - either
+    - formatters
+    - js-uri
+    - maybe
+    - prelude
+    - record-studio
+    - routing-duplex
+    - strings-extra
+    - uint
+    - undefined-is-not-a-problem
+    - untagged-union
+    - uri
+  run:
+    main: Verify.JsLibraries
