@@ -111,12 +111,12 @@ packages here don't support.
 
 | | Packages |
 | --- | --- |
-| Go's standard library, from [purescript-go](https://github.com/i-am-the-slime/purescript-go) `v0.5.0` | `go-io`, `go-os`, `go-exec`, `go-http`, `go-time`, `go-bytes`, `go-map`, `go-spec` |
-| [yoga-protobuf](https://github.com/rowtype-yoga/purescript-yoga-protobuf) `v0.2.0` | `yoga-protobuf` |
-| [yoga-go-http-om](https://github.com/rowtype-yoga/purescript-yoga-go-http-om) `v0.2.1` | `yoga-go-http-om` |
+| Go's standard library, from [purescript-go](https://github.com/i-am-the-slime/purescript-go) `v0.6.0` | `go-io`, `go-os`, `go-exec`, `go-http`, `go-time`, `go-bytes`, `go-map`, `go-spec`, `go-crypto`, `go-csv` |
+| [yoga-protobuf](https://github.com/rowtype-yoga/purescript-yoga-protobuf) `v0.3.0` | `yoga-protobuf` |
+| [yoga-go-http-om](https://github.com/rowtype-yoga/purescript-yoga-go-http-om) `v0.3.1` | `yoga-go-http-om` |
 | [yoga-om-layer](https://github.com/rowtype-yoga/purescript-yoga-om-layer) `v2.2.0` | `yoga-om-layer` |
 | [yoga-postgres](https://github.com/rowtype-yoga/purescript-yoga-postgres) `v0.4.0`, [yoga-postgres-om](https://github.com/rowtype-yoga/purescript-yoga-postgres-om) `v0.2.0` and [yoga-sql-types](https://github.com/rowtype-yoga/purescript-yoga-sql-types) `v0.3.0`, Postgres on pgx | `yoga-postgres`, `yoga-postgres-io`, `yoga-postgres-om`, `yoga-postgres-omio`, `yoga-sql-types` |
-| [yoga-connect](https://github.com/rowtype-yoga/purescript-yoga-connect) `v0.3.2` | `yoga-connect`, `yoga-connect-go`, `yoga-strom-io` |
+| [yoga-connect](https://github.com/rowtype-yoga/purescript-yoga-connect) `v0.4.0` | `yoga-connect`, `yoga-connect-go`, `yoga-strom-io` |
 | [Bubble Tea](https://github.com/i-am-the-slime/purescript-bubbletea) `v0.3.0`, [Bubbles](https://github.com/i-am-the-slime/purescript-bubbles), [Huh](https://github.com/i-am-the-slime/purescript-huh), [Lip Gloss](https://github.com/i-am-the-slime/purescript-lipgloss), [Harmonica](https://github.com/i-am-the-slime/purescript-harmonica) and [Glamour](https://github.com/i-am-the-slime/purescript-glamour) `v0.2.0` | `bubbletea`, `bubbles`, `huh`, `lipgloss`, `harmonica`, `glamour` |
 | The registry, from its package set `80.8.1` | `prelude`, `effect`, `aff`, `avar`, `arrays`, `strings`, `ordered-collections`, `unordered-collections`, `foreign-object`, `refs`, `st`, `transformers`, `variant`, `record`, `datetime`, `now`, `int64`, `yoga-json`, `yoga-om`, `spec`, `uuid` and what they need: 79 packages |
 
