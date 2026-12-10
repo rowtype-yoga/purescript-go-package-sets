@@ -33,6 +33,7 @@ import Effect.Console (log)
 import Foreign (Foreign)
 import Foreign.Object as Object
 import Go.FilePath (FilePath(..))
+import Go.IO (toAff)
 import Go.OS (Arg(..), EnvName(..), EnvValue(..), ExitCode(..))
 import Go.OS as OS
 import Go.OS.Exec (Program(..), command)
@@ -201,21 +202,24 @@ report outcomes unchecked = do
 -- | Runs the program in the directory: its standard output, or what went wrong.
 runIn :: FilePath -> Program -> Array String -> Aff (Either String String)
 runIn directory program arguments = do
-  ran <- Exec.runAff ((command program (map Arg arguments)) { dir = Just directory })
-  pure case ran of
-    Left failure -> Left (show failure)
-    Right output
-      | output.exitCode == ExitCode 0 -> Right output.stdout
-      | otherwise -> Left (lastLines 40 (output.stderr <> output.stdout))
+  started <- Exec.start ((command program (map Arg arguments)) { dir = Just directory }) # liftEffect
+  case started of
+    Left failure -> pure (Left (show failure))
+    Right process -> toAff (Exec.wait process) <#> case _ of
+      Left failure -> Left (show failure)
+      Right output
+        | output.exitCode == ExitCode 0 -> Right output.stdout
+        | otherwise -> Left (lastLines 40 (output.stderr <> output.stdout))
 
--- | Runs the binary, and kills it if it's still going after the limit.
+-- | Runs the binary, and kills it if it's still going after the limit. Its `wait` blocks a thread
+-- | of its own, which the kill ends.
 runWithin :: Milliseconds -> FilePath -> Aff (Either String String)
 runWithin limit (FilePath binary) = do
   started <- Exec.start (command (Program binary) []) # liftEffect
   case started of
     Left failure -> pure (Left (show failure))
     Right process -> do
-      finished <- sequential (parallel (Just <$> Exec.wait process) <|> parallel (Nothing <$ delay limit))
+      finished <- sequential (parallel (Just <$> toAff (Exec.wait process)) <|> parallel (Nothing <$ delay limit))
       case finished of
         Nothing -> do
           _ <- Exec.kill process # liftEffect

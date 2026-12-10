@@ -1,0 +1,9 @@
+package:
+  name: verify-go-slog
+  dependencies:
+    - datetime
+    - effect
+    - go-slog
+    - prelude
+  run:
+    main: Verify.GoSlog

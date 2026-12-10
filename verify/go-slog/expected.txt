@@ -1,0 +1,3 @@
+level=INFO msg=listening address=:8080 tls=false
+level=WARN msg=slow request.path=/report request.took=1.25s
+{"level":"DEBUG","msg":"cache","service":"api","hits":41,"keys":["a","b"],"user":{"id":7,"name":"Ada"}}

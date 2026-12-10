@@ -70,6 +70,7 @@
     "enums": "6.0.1",
     "exceptions": "6.1.0",
     "exists": "6.0.0",
+    "exitcodes": "4.0.0",
     "filterable": "5.0.0",
     "fixed-points": "7.0.0",
     "fixed-precision": "5.0.0",
@@ -92,7 +93,7 @@
     },
     "go-bytes": {
       "git": "https://github.com/i-am-the-slime/purescript-go.git",
-      "ref": "v0.6.0",
+      "ref": "v0.8.0",
       "subdir": "packages/go-bytes",
       "dependencies": [
         "newtype",
@@ -101,7 +102,7 @@
     },
     "go-crypto": {
       "git": "https://github.com/i-am-the-slime/purescript-go.git",
-      "ref": "v0.6.0",
+      "ref": "v0.8.0",
       "subdir": "packages/go-crypto",
       "dependencies": [
         "effect",
@@ -115,7 +116,7 @@
     },
     "go-csv": {
       "git": "https://github.com/i-am-the-slime/purescript-go.git",
-      "ref": "v0.6.0",
+      "ref": "v0.8.0",
       "subdir": "packages/go-csv",
       "dependencies": [
         "effect",
@@ -130,7 +131,7 @@
     },
     "go-exec": {
       "git": "https://github.com/i-am-the-slime/purescript-go.git",
-      "ref": "v0.6.0",
+      "ref": "v0.8.0",
       "subdir": "packages/go-exec",
       "dependencies": [
         "aff",
@@ -147,10 +148,11 @@
     },
     "go-http": {
       "git": "https://github.com/i-am-the-slime/purescript-go.git",
-      "ref": "v0.6.0",
+      "ref": "v0.8.0",
       "subdir": "packages/go-http",
       "dependencies": [
         "aff",
+        "datetime",
         "effect",
         "either",
         "go-bytes",
@@ -162,7 +164,7 @@
     },
     "go-io": {
       "git": "https://github.com/i-am-the-slime/purescript-go.git",
-      "ref": "v0.6.0",
+      "ref": "v0.8.0",
       "subdir": "packages/go-io",
       "dependencies": [
         "aff",
@@ -185,7 +187,7 @@
     },
     "go-map": {
       "git": "https://github.com/i-am-the-slime/purescript-go.git",
-      "ref": "v0.6.0",
+      "ref": "v0.8.0",
       "subdir": "packages/go-map",
       "dependencies": [
         "effect",
@@ -194,9 +196,24 @@
         "tuples"
       ]
     },
+    "go-optparse": {
+      "git": "https://github.com/i-am-the-slime/purescript-go.git",
+      "ref": "v0.8.0",
+      "subdir": "packages/go-optparse",
+      "dependencies": [
+        "effect",
+        "enums",
+        "exitcodes",
+        "go-os",
+        "newtype",
+        "optparse",
+        "prelude",
+        "tuples"
+      ]
+    },
     "go-os": {
       "git": "https://github.com/i-am-the-slime/purescript-go.git",
-      "ref": "v0.6.0",
+      "ref": "v0.8.0",
       "subdir": "packages/go-os",
       "dependencies": [
         "aff",
@@ -212,9 +229,39 @@
         "prelude"
       ]
     },
+    "go-signal": {
+      "git": "https://github.com/i-am-the-slime/purescript-go.git",
+      "ref": "v0.8.0",
+      "subdir": "packages/go-signal",
+      "dependencies": [
+        "aff",
+        "datetime",
+        "effect",
+        "either",
+        "go-io",
+        "maybe",
+        "parallel",
+        "prelude",
+        "tuples"
+      ]
+    },
+    "go-slog": {
+      "git": "https://github.com/i-am-the-slime/purescript-go.git",
+      "ref": "v0.8.0",
+      "subdir": "packages/go-slog",
+      "dependencies": [
+        "datetime",
+        "effect",
+        "go-io",
+        "maybe",
+        "newtype",
+        "prelude",
+        "record"
+      ]
+    },
     "go-spec": {
       "git": "https://github.com/i-am-the-slime/purescript-go.git",
-      "ref": "v0.6.0",
+      "ref": "v0.8.0",
       "subdir": "packages/go-spec",
       "dependencies": [
         "aff",
@@ -230,7 +277,7 @@
     },
     "go-time": {
       "git": "https://github.com/i-am-the-slime/purescript-go.git",
-      "ref": "v0.6.0",
+      "ref": "v0.8.0",
       "subdir": "packages/go-time",
       "dependencies": [
         "datetime",
@@ -297,10 +344,16 @@
     "mmorph": "7.0.0",
     "monad-loops": "0.5.0",
     "newtype": "5.0.0",
+    "node-buffer": "9.0.0",
+    "node-event-emitter": "3.0.0",
+    "node-process": "11.2.0",
+    "node-streams": "9.0.1",
     "nonempty": "7.0.0",
     "now": "6.0.0",
     "nullable": "6.0.0",
     "numbers": "9.0.1",
+    "open-memoize": "6.2.0",
+    "optparse": "5.0.1",
     "ordered-collections": "3.2.0",
     "orders": "6.0.0",
     "parallel": "7.0.0",
@@ -308,6 +361,7 @@
     "partial": "4.0.0",
     "pathy": "9.0.0",
     "pipes": "8.0.0",
+    "posix-types": "6.0.0",
     "precise": "6.0.0",
     "prelude": "6.0.2",
     "profunctor": "6.0.1",

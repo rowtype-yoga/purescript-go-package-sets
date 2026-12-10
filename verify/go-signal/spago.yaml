@@ -1,0 +1,12 @@
+package:
+  name: verify-go-signal
+  dependencies:
+    - aff
+    - console
+    - datetime
+    - effect
+    - go-io
+    - go-signal
+    - prelude
+  run:
+    main: Verify.GoSignal

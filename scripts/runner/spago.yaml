@@ -11,6 +11,7 @@ package:
     - foreign
     - foreign-object
     - go-exec
+    - go-io
     - go-os
     - maybe
     - newtype
