@@ -1,0 +1,11 @@
+package:
+  name: verify-go-websocket
+  dependencies:
+    - effect
+    - either
+    - go-http
+    - go-io
+    - go-websocket
+    - prelude
+  run:
+    main: Verify.GoWebSocket

@@ -1,0 +1,12 @@
+package:
+  name: verify-go-compress
+  dependencies:
+    - arrays
+    - effect
+    - either
+    - go-bytes
+    - go-compress
+    - go-io
+    - prelude
+  run:
+    main: Verify.GoCompress

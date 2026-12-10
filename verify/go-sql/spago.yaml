@@ -1,0 +1,12 @@
+package:
+  name: verify-go-sql
+  dependencies:
+    - effect
+    - either
+    - foldable-traversable
+    - go-io
+    - go-sql
+    - prelude
+    - yoga-sql-types
+  run:
+    main: Verify.GoSql

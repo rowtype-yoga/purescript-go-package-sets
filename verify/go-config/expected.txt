@@ -1,0 +1,4 @@
+(Right { server: { host: "localhost", port: 8080 } })
+(Right { owner: { born: "1979-05-27" }, title: "app" })
+(Left (SyntaxError { line: (Just 2), column: Nothing, message: "did not find expected ',' or ']'" }))
+(Right ["HOST","URL"])

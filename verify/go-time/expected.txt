@@ -1,2 +1,6 @@
 date only: 2026-11-25
 time only: 10:30:00
+in Berlin: 2026-03-29T01:30:00+01:00
+an hour later: 2026-03-29T03:30:00+02:00
+duration: 1h30m15s
+plus 45m: 2h15m15s

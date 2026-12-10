@@ -1,0 +1,3 @@
+"notes/monday.txt" 4
+(Right unit)
+(Right "moin")

@@ -1,0 +1,4 @@
+5700 bytes, gzipped 104
+(Right "Der Mond ist aufgegangen, die goldnen Sternlein prangen. ")
+(Right (Right unit))
+(Right "streamed through gzip")
