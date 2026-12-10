@@ -559,6 +559,57 @@
     "matryoshka": "1.0.0",
     "maybe": "6.0.0",
     "mmorph": "7.0.0",
+    "mog": {
+      "git": "https://github.com/rowtype-yoga/purescript-mog.git",
+      "ref": "v0.1.0",
+      "subdir": "packages/mog",
+      "dependencies": [
+        "effect",
+        "either",
+        "exceptions",
+        "go-io",
+        "go-otel",
+        "parallel",
+        "prelude",
+        "refs",
+        "tailrec",
+        "transformers",
+        "variant"
+      ]
+    },
+    "mog-layer": {
+      "git": "https://github.com/rowtype-yoga/purescript-mog.git",
+      "ref": "v0.1.0",
+      "subdir": "packages/mog-layer",
+      "dependencies": [
+        "arrays",
+        "effect",
+        "either",
+        "exceptions",
+        "foldable-traversable",
+        "go-io",
+        "maybe",
+        "mog",
+        "prelude",
+        "record",
+        "record-studio",
+        "refs",
+        "typelevel-prelude",
+        "variant"
+      ]
+    },
+    "mog-slog": {
+      "git": "https://github.com/rowtype-yoga/purescript-mog.git",
+      "ref": "v0.1.0",
+      "subdir": "packages/mog-slog",
+      "dependencies": [
+        "go-otel",
+        "go-slog",
+        "mog",
+        "prelude",
+        "transformers"
+      ]
+    },
     "monad-loops": "0.5.0",
     "newtype": "5.0.0",
     "node-buffer": "9.0.0",
@@ -704,6 +755,46 @@
       ]
     },
     "yoga-http-api": "0.3.4",
+    "yoga-http-mog": {
+      "git": "https://github.com/rowtype-yoga/purescript-yoga-http-mog.git",
+      "ref": "v0.5.0",
+      "dependencies": [
+        "aff",
+        "arrays",
+        "bifunctors",
+        "datetime",
+        "effect",
+        "either",
+        "exceptions",
+        "foldable-traversable",
+        "foreign",
+        "foreign-object",
+        "go-crypto",
+        "go-http",
+        "go-io",
+        "go-jwt",
+        "go-oauth",
+        "go-otel",
+        "maybe",
+        "mog",
+        "newtype",
+        "now",
+        "parallel",
+        "prelude",
+        "record",
+        "refs",
+        "strings",
+        "transformers",
+        "tuples",
+        "typelevel-prelude",
+        "unsafe-coerce",
+        "variant",
+        "yoga-http-api",
+        "yoga-json",
+        "yoga-om",
+        "yoga-om-layer"
+      ]
+    },
     "yoga-json": "5.2.1",
     "yoga-om": "2.2.1",
     "yoga-om-layer": {
@@ -912,6 +1003,21 @@
         "yoga-go-http-om"
       ]
     },
-    "yoga-tree": "1.0.0"
+    "yoga-tree": "1.0.0",
+    "yoga-yaml": {
+      "git": "https://github.com/rowtype-yoga/purescript-yoga-yaml.git",
+      "ref": "v0.1.0",
+      "dependencies": [
+        "arrays",
+        "either",
+        "foldable-traversable",
+        "foreign",
+        "functions",
+        "maybe",
+        "prelude",
+        "transformers",
+        "yoga-json"
+      ]
+    }
   }
 }

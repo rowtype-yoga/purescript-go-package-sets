@@ -1,0 +1,4 @@
+build config
+open database
+close database
+result: db:prod/users

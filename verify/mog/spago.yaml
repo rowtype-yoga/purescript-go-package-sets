@@ -1,0 +1,11 @@
+package:
+  name: verify-mog
+  dependencies:
+    - console
+    - effect
+    - either
+    - go-io
+    - mog
+    - prelude
+  run:
+    main: Verify.Mog

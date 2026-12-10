@@ -1,0 +1,12 @@
+package:
+  name: verify-yoga-yaml
+  dependencies:
+    - console
+    - effect
+    - either
+    - prelude
+    - strings
+    - yoga-json
+    - yoga-yaml
+  run:
+    main: Verify.YogaYAML

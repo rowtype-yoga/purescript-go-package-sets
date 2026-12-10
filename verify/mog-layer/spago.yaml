@@ -1,0 +1,12 @@
+package:
+  name: verify-mog-layer
+  dependencies:
+    - console
+    - effect
+    - either
+    - go-io
+    - mog
+    - mog-layer
+    - prelude
+  run:
+    main: Verify.MogLayer

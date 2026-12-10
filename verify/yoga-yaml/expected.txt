@@ -1,0 +1,10 @@
+read: (Right { debug: false, name: "api", port: 8080, tags: ["go","purs"] })
+write:
+tags:
+  - go
+  - purs
+port: 8080
+name: api
+debug: false
+
+error names line 2: true
