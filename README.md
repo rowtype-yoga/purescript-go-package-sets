@@ -19,7 +19,7 @@ package:
     - prelude
 workspace:
   packageSet:
-    url: https://raw.githubusercontent.com/rowtype-yoga/purescript-go-package-sets/go-0.1.18-20261201/packages.json
+    url: https://raw.githubusercontent.com/rowtype-yoga/purescript-go-package-sets/go-0.1.19-20261211/packages.json
 ```
 
 ```purescript
@@ -41,7 +41,7 @@ $ googoo run
 hello from Go
 ```
 
-You need googoo 0.1.18-go.7 or newer, Go 1.27 and Spago 1.0:
+You need googoo 0.1.19-go.5 or newer, Go 1.27 and Spago 1.0:
 
 ```bash
 brew install spago i-am-the-slime/tap/googoo
@@ -74,7 +74,7 @@ package:
       - spec
 workspace:
   packageSet:
-    url: https://raw.githubusercontent.com/rowtype-yoga/purescript-go-package-sets/go-0.1.18-20261201/packages.json
+    url: https://raw.githubusercontent.com/rowtype-yoga/purescript-go-package-sets/go-0.1.19-20261211/packages.json
 ```
 
 ```purescript
@@ -134,6 +134,7 @@ the oldest one the set was checked with, newer ones work too. A second set on th
 
 | Tag | googoo | Registry set | What changed |
 | --- | --- | --- | --- |
+| `go-0.1.19-20261211` | 0.1.19-go.5 | 80.8.1 | purescript-go `v0.12.0`: go-otel, go-prometheus, go-diagnostics, go-jwt, go-oauth, go-strings, more go-crypto and go-http; yoga-go-http-om `v0.4.1`: tracing and bearer middleware, OmIO; js-uri, uri, routing-duplex, formatters, strings-extra, uint and debug, whose JavaScript foreign imports googoo now implements in Go |
 | `go-0.1.18-20261201` | googoo main after 0.1.18-go.14 (iris-go v0.9.6) | 80.8.1 | purescript-go `v0.6.0`: go-crypto, go-csv, `Go.OS.File` line reading, go-http runs handlers with `aff.RunHere`; yoga-go-http-om `v0.3.0`: typed JSON replies, fewer allocations, readable 400s, middleware; yoga-connect `v0.4.0`: Connect JSON on Go and `map<k, v>` fields |
 | `go-0.1.18-20261128` | 0.1.18-go.12 | 80.8.1 | checked with googoo 0.1.18-go.12, the same packages as before |
 | `go-0.1.18-20261127` | 0.1.18-go.7 | 80.8.1 | checked with googoo 0.1.18-go.7, the same packages as before |
