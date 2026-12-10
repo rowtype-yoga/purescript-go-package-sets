@@ -1,0 +1,14 @@
+js-uri: (Just "a%20b%2F%C3%A9%2a") Nothing (Just "€")
+routing-duplex: /tag/x%2Fy%20%C3%BC (Right (Post 12)) (Left (MalformedURIComponent "%zz"))
+uri: ?a=b%20c&d
+formatters: 1,234,567.89 100.10
+strings-extra: 3 1
+uint: 4294967295u 4294967289.0
+untagged-union: Nothing (Just "text")
+undefined-is-not-a-problem: Nothing (Just 3)
+record-studio: one
+{
+  debug: Just {
+    value0: 1,
+  },
+}
