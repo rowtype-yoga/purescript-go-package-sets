@@ -1,0 +1,3 @@
+signed: { roles: ["admin"], sub: "ada" }
+wrong audience: rejected
+alg none: rejected

@@ -1,0 +1,14 @@
+package:
+  name: verify-go-diagnostics
+  dependencies:
+    - console
+    - effect
+    - either
+    - exceptions
+    - go-diagnostics
+    - go-http
+    - go-io
+    - newtype
+    - prelude
+  run:
+    main: Verify.GoDiagnostics

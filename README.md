@@ -111,10 +111,10 @@ packages here don't support.
 
 | | Packages |
 | --- | --- |
-| Go's standard library, from [purescript-go](https://github.com/i-am-the-slime/purescript-go) `v0.11.0` | `go-io`, `go-os`, `go-exec`, `go-http`, `go-websocket`, `go-time`, `go-bytes`, `go-map`, `go-spec`, `go-crypto`, `go-encoding`, `go-compress`, `go-archive`, `go-csv`, `go-sql` (SQLite without cgo), `go-config` (`.env`, YAML, TOML), `go-slog`, `go-signal` (not on Windows), `go-optparse` |
+| Go's standard library, from [purescript-go](https://github.com/i-am-the-slime/purescript-go) `v0.12.0` | `go-io`, `go-os`, `go-exec`, `go-http`, `go-websocket`, `go-time`, `go-bytes`, `go-strings`, `go-map`, `go-spec`, `go-crypto` (HMAC, AES-GCM, Ed25519/ECDSA/RSA, JWK, argon2id passwords), `go-jwt`, `go-oauth` (OAuth 2.0 with PKCE, OpenID Connect), `go-otel` (OpenTelemetry traces and metrics), `go-prometheus`, `go-diagnostics` (health, readiness, pprof), `go-encoding`, `go-compress`, `go-archive`, `go-csv`, `go-sql` (SQLite without cgo), `go-config` (`.env`, YAML, TOML), `go-slog`, `go-signal` (not on Windows), `go-optparse` |
 | [optparse](https://pursuit.purescript.org/packages/purescript-optparse) `5.0.1`, from the registry, with what it needs; on Go through `go-optparse`'s `Go.Options.Applicative` | `optparse`, `exitcodes`, `open-memoize`, `node-process`, `node-streams`, `node-buffer`, `node-event-emitter`, `posix-types` |
 | [yoga-protobuf](https://github.com/rowtype-yoga/purescript-yoga-protobuf) `v0.3.0` | `yoga-protobuf` |
-| [yoga-go-http-om](https://github.com/rowtype-yoga/purescript-yoga-go-http-om) `v0.3.1` | `yoga-go-http-om` |
+| [yoga-go-http-om](https://github.com/rowtype-yoga/purescript-yoga-go-http-om) `v0.4.1`, with tracing and bearer-token middleware | `yoga-go-http-om` |
 | [yoga-om-layer](https://github.com/rowtype-yoga/purescript-yoga-om-layer) `v2.2.0` | `yoga-om-layer` |
 | [yoga-postgres](https://github.com/rowtype-yoga/purescript-yoga-postgres) `v0.4.0`, [yoga-postgres-om](https://github.com/rowtype-yoga/purescript-yoga-postgres-om) `v0.2.0` and [yoga-sql-types](https://github.com/rowtype-yoga/purescript-yoga-sql-types) `v0.3.0`, Postgres on pgx | `yoga-postgres`, `yoga-postgres-io`, `yoga-postgres-om`, `yoga-postgres-omio`, `yoga-sql-types` |
 | [yoga-connect](https://github.com/rowtype-yoga/purescript-yoga-connect) `v0.4.0` | `yoga-connect`, `yoga-connect-go`, `yoga-strom-io` |

@@ -1,0 +1,14 @@
+package:
+  name: verify-go-otel
+  dependencies:
+    - arrays
+    - console
+    - effect
+    - either
+    - go-io
+    - go-otel
+    - maybe
+    - newtype
+    - prelude
+  run:
+    main: Verify.GoOTel

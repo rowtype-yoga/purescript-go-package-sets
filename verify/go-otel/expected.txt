@@ -1,0 +1,3 @@
+load cart plan=Nothing has parent=true
+checkout plan=(Just "pro") has parent=false
+verify.visits: (Just 2.0)

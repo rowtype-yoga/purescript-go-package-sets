@@ -1,0 +1,12 @@
+package:
+  name: verify-go-oauth
+  dependencies:
+    - arrays
+    - console
+    - effect
+    - foldable-traversable
+    - go-oauth
+    - prelude
+    - strings
+  run:
+    main: Verify.GoOAuth

@@ -1,0 +1,14 @@
+package:
+  name: verify-go-jwt
+  dependencies:
+    - console
+    - effect
+    - either
+    - go-bytes
+    - go-crypto
+    - go-io
+    - go-jwt
+    - maybe
+    - prelude
+  run:
+    main: Verify.GoJWT

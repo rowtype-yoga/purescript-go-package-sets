@@ -1,0 +1,7 @@
+https://auth.example/authorize
+access_type=offline
+client_id=app
+code_challenge_method=S256
+redirect_uri=https%3A%2F%2Fapp.example%2Fcallback
+response_type=code
+scope=openid+email
