@@ -1,0 +1,9 @@
+parsed from no arguments: { name: "Ada", times: 2 }
+Usage: greet [--name NAME] [--times N]
+  Says moin
+
+Available options:
+  --name NAME              Who to greet
+  --times N                How often (default: 2)
+  -h,--help                Show this help text
+exit code Success

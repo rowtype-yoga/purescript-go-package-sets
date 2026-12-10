@@ -6,14 +6,14 @@ import Data.Either (Either(..))
 import Data.Maybe (fromMaybe)
 import Data.Newtype (un)
 import Effect (Effect)
-import Effect.Aff (Aff, launchAff_)
 import Effect.Class (liftEffect)
 import Effect.Class.Console (log)
+import Go.IO (IO, launchIO_)
 import Go.Net.HTTP (Address(..), QueryName(..), URL(..))
 import Go.Net.HTTP as HTTP
 
 main :: Effect Unit
-main = launchAff_ do
+main = launchIO_ do
   started <- HTTP.start (Address "127.0.0.1:0") greet # liftEffect
   case started of
     Left failure -> log ("start failed: " <> show failure)
@@ -25,5 +25,5 @@ main = launchAff_ do
       HTTP.shutdown server
       log "shut down"
 
-greet :: HTTP.Request -> Aff HTTP.Response
+greet :: HTTP.Request -> IO HTTP.Response
 greet request = pure (HTTP.ok ("hello " <> fromMaybe "stranger" (HTTP.query (QueryName "name") request)))

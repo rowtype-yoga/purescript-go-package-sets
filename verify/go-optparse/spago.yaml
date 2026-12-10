@@ -1,0 +1,10 @@
+package:
+  name: verify-go-optparse
+  dependencies:
+    - console
+    - effect
+    - go-optparse
+    - prelude
+    - tuples
+  run:
+    main: Verify.GoOptparse

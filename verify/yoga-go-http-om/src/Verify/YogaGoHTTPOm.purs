@@ -43,6 +43,6 @@ getUser = handle do
   else reject @"notFound" { error: "no user " <> show path.id }
 
 statusAndBody :: String -> Aff String
-statusAndBody url = HTTP.get (URL url) <#> case _ of
+statusAndBody url = toAff (HTTP.get (URL url)) <#> case _ of
   Left failure -> "get failed: " <> show failure
   Right response -> show (HTTP.status response) <> " " <> HTTP.responseBody response

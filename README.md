@@ -111,7 +111,8 @@ packages here don't support.
 
 | | Packages |
 | --- | --- |
-| Go's standard library, from [purescript-go](https://github.com/i-am-the-slime/purescript-go) `v0.6.0` | `go-io`, `go-os`, `go-exec`, `go-http`, `go-time`, `go-bytes`, `go-map`, `go-spec`, `go-crypto`, `go-csv` |
+| Go's standard library, from [purescript-go](https://github.com/i-am-the-slime/purescript-go) `v0.8.0` | `go-io`, `go-os`, `go-exec`, `go-http`, `go-time`, `go-bytes`, `go-map`, `go-spec`, `go-crypto`, `go-csv`, `go-slog`, `go-signal` (not on Windows), `go-optparse` |
+| [optparse](https://pursuit.purescript.org/packages/purescript-optparse) `5.0.1`, from the registry, with what it needs; on Go through `go-optparse`'s `Go.Options.Applicative` | `optparse`, `exitcodes`, `open-memoize`, `node-process`, `node-streams`, `node-buffer`, `node-event-emitter`, `posix-types` |
 | [yoga-protobuf](https://github.com/rowtype-yoga/purescript-yoga-protobuf) `v0.3.0` | `yoga-protobuf` |
 | [yoga-go-http-om](https://github.com/rowtype-yoga/purescript-yoga-go-http-om) `v0.3.1` | `yoga-go-http-om` |
 | [yoga-om-layer](https://github.com/rowtype-yoga/purescript-yoga-om-layer) `v2.2.0` | `yoga-om-layer` |
