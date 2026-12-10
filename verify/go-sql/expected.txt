@@ -1,0 +1,4 @@
+inserted 1
+inserted 1
+(ConstraintViolation PrimaryKey "constraint failed: UNIQUE constraint failed: people.name (1555)")
+(Right [{ age: 85, name: "Grace" }])

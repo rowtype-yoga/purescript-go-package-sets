@@ -1,0 +1,9 @@
+package:
+  name: verify-go-config
+  dependencies:
+    - console
+    - effect
+    - go-config
+    - prelude
+  run:
+    main: Verify.GoConfig

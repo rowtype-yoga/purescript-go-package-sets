@@ -1,0 +1,11 @@
+package:
+  name: verify-go-encoding
+  dependencies:
+    - console
+    - effect
+    - either
+    - go-bytes
+    - go-encoding
+    - prelude
+  run:
+    main: Verify.GoEncoding

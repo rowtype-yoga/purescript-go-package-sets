@@ -1,0 +1,13 @@
+package:
+  name: verify-go-archive
+  dependencies:
+    - effect
+    - either
+    - foldable-traversable
+    - go-archive
+    - go-bytes
+    - go-io
+    - go-os
+    - prelude
+  run:
+    main: Verify.GoArchive
