@@ -1,0 +1,15 @@
+package:
+  name: verify-parsers
+  description: The registry's parsers and pretty printer, compiled to Go and run
+  dependencies:
+    - arrays
+    - console
+    - dodo-printer
+    - effect
+    - language-cst-parser
+    - parsing
+    - prelude
+    - string-parsers
+    - strings
+  run:
+    main: Verify.Parsers

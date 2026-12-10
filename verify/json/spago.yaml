@@ -1,0 +1,20 @@
+package:
+  name: verify-json
+  description: The registry's JSON libraries and codecs, compiled to Go and run
+  dependencies:
+    - argonaut-codecs
+    - argonaut-core
+    - argonaut-generic
+    - argonaut-traversals
+    - codec
+    - codec-argonaut
+    - codec-json
+    - console
+    - effect
+    - either
+    - json
+    - maybe
+    - prelude
+    - profunctor-lenses
+  run:
+    main: Verify.Json

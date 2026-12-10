@@ -1,0 +1,6 @@
+json: (Right "[1,2]")
+argonaut-codecs: {"year":2013,"name":"PureScript"} { name: "PureScript", year: 2013 }
+argonaut-generic: {"values":["Ada"],"tag":"Gopher"} true
+argonaut-traversals: (Just 42.0)
+codec-argonaut: { name: "PureScript", year: 2013 }
+codec-json: {"name":"PureScript","year":2013} { name: "PureScript", year: 2013 }
