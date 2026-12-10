@@ -1,0 +1,4 @@
+status: 200
+# HELP verify_orders_total Orders placed
+# TYPE verify_orders_total counter
+verify_orders_total{otel_scope_name="github.com/i-am-the-slime/purescript-go/go-otel",otel_scope_schema_url="",otel_scope_version="",shop="berlin"} 2

@@ -1,0 +1,16 @@
+package:
+  name: verify-go-prometheus
+  dependencies:
+    - console
+    - effect
+    - either
+    - exceptions
+    - go-http
+    - go-io
+    - go-otel
+    - go-prometheus
+    - newtype
+    - prelude
+    - strings
+  run:
+    main: Verify.GoPrometheus

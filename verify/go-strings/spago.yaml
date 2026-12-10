@@ -1,0 +1,9 @@
+package:
+  name: verify-go-strings
+  dependencies:
+    - console
+    - effect
+    - go-strings
+    - prelude
+  run:
+    main: Verify.GoStrings
