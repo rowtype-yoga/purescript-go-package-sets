@@ -757,7 +757,7 @@
     "yoga-http-api": "0.3.4",
     "yoga-http-mog": {
       "git": "https://github.com/rowtype-yoga/purescript-yoga-http-mog.git",
-      "ref": "v0.5.0",
+      "ref": "v0.5.1",
       "dependencies": [
         "aff",
         "arrays",
@@ -775,6 +775,7 @@
         "go-jwt",
         "go-oauth",
         "go-otel",
+        "go-slog",
         "maybe",
         "mog",
         "newtype",
