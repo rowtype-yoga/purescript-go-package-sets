@@ -1,2 +1,2 @@
 ask: moin
-catch: no user 42
+handleErrors: no user 42
