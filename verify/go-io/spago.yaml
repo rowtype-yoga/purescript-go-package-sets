@@ -1,9 +1,11 @@
 package:
   name: verify-go-io
   dependencies:
+    - arrays
     - effect
     - foldable-traversable
     - go-io
+    - maybe
     - prelude
   run:
     main: Verify.GoIO

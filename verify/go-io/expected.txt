@@ -1,1 +1,2 @@
 squared on four threads: [1,4,9,16]
+chunks through a queue of four elements: [[1,2,3],[4,5],[6]]
