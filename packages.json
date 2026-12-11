@@ -561,7 +561,7 @@
     "mmorph": "7.0.0",
     "mog": {
       "git": "https://github.com/rowtype-yoga/purescript-mog.git",
-      "ref": "v0.1.0",
+      "ref": "v0.2.0",
       "subdir": "packages/mog",
       "dependencies": [
         "effect",
@@ -569,8 +569,10 @@
         "exceptions",
         "go-io",
         "go-otel",
+        "maybe",
         "parallel",
         "prelude",
+        "record",
         "refs",
         "tailrec",
         "transformers",
@@ -579,7 +581,7 @@
     },
     "mog-layer": {
       "git": "https://github.com/rowtype-yoga/purescript-mog.git",
-      "ref": "v0.1.0",
+      "ref": "v0.2.0",
       "subdir": "packages/mog-layer",
       "dependencies": [
         "arrays",
@@ -598,16 +600,39 @@
         "variant"
       ]
     },
+    "mog-prelude": {
+      "git": "https://github.com/rowtype-yoga/purescript-mog.git",
+      "ref": "v0.2.0",
+      "subdir": "packages/mog-prelude",
+      "dependencies": [
+        "effect",
+        "either",
+        "foldable-traversable",
+        "go-io",
+        "go-otel",
+        "go-slog",
+        "maybe",
+        "mog",
+        "mog-layer",
+        "mog-slog",
+        "newtype",
+        "prelude",
+        "refs",
+        "tuples",
+        "typelevel-prelude"
+      ]
+    },
     "mog-slog": {
       "git": "https://github.com/rowtype-yoga/purescript-mog.git",
-      "ref": "v0.1.0",
+      "ref": "v0.2.0",
       "subdir": "packages/mog-slog",
       "dependencies": [
         "go-otel",
         "go-slog",
         "mog",
         "prelude",
-        "transformers"
+        "transformers",
+        "typelevel-prelude"
       ]
     },
     "monad-loops": "0.5.0",
@@ -720,7 +745,7 @@
     "yoga-http-api": "0.3.4",
     "yoga-http-mog": {
       "git": "https://github.com/rowtype-yoga/purescript-yoga-http-mog.git",
-      "ref": "v0.5.1",
+      "ref": "v0.6.0",
       "dependencies": [
         "aff",
         "arrays",
@@ -741,6 +766,7 @@
         "go-slog",
         "maybe",
         "mog",
+        "mog-prelude",
         "newtype",
         "now",
         "parallel",

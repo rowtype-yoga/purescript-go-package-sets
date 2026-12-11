@@ -1,0 +1,11 @@
+package:
+  name: verify-mog-prelude
+  description: Mog.Prelude as the only import of a service module, compiled to Go and run
+  dependencies:
+    - arrays
+    - console
+    - go-io
+    - mog
+    - mog-prelude
+  run:
+    main: Verify.MogPrelude
