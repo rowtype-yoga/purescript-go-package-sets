@@ -15,8 +15,8 @@ import Go.IO (launchIO_)
 import Go.IO.Console (log)
 import Go.OS (ExitCode(..))
 import Go.OS as OS
-import Yoga.Connect.Om (type (:=), Connection, ConnectError, Handler, Host(..), Message, OmIO, Port(..), ServerStream, Service, Unary, ask, client, connect, createServer, handle, liftIO, listen, printProto, registerServiceWith, reject, runOmIO)
-import Yoga.OmIO.Strom as Strom
+import Yoga.Connect.Om (type (:=), Connection, ConnectError, Handler, Host(..), Message, Mog, Port(..), ServerStream, Service, Unary, ask, client, connect, createServer, handle, liftIO, listen, printProto, registerServiceWith, reject, runMog)
+import Yoga.Mog.Strom as Strom
 
 type Counter = Service "counter.v1.Counter"
   { add :: Unary Amount Amount (tooMuch :: Int)
@@ -31,7 +31,7 @@ main = launchIO_ do
   registerServiceWith @Counter { start: 40 } { add, countTo } server # liftEffect
   bound <- listen { host: Host "127.0.0.1", port: Port 0 } server
   connection <- connect ("http://127.0.0.1:" <> show (portOf bound.port)) # liftEffect
-  outcome <- runOmIO unit (callBoth connection)
+  outcome <- runMog unit (callBoth connection)
   log (either describeFailure (const "done") outcome)
   log (printProto @Counter)
   OS.exit (ExitCode 0) # liftEffect
@@ -40,7 +40,7 @@ main = launchIO_ do
 
 type Failures = (tooMuch :: Int, connectError :: ConnectError)
 
-callBoth :: Connection -> OmIO Unit Failures Unit
+callBoth :: Connection -> Mog Unit Failures Unit
 callBoth connection = do
   let counter = client @Counter connection
   { amount } <- counter.add { amount: 2 }

@@ -7,13 +7,13 @@ package:
     - go-io
     - go-os
     - greeter-proto
+    - mog
     - prelude
     - strings
     - transformers
     - variant
     - yoga-connect
     - yoga-connect-go
-    - yoga-go-http-om
     - yoga-strom-io
   run:
     main: Verify.YogaConnectGo
