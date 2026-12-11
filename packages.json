@@ -972,7 +972,7 @@
     },
     "yoga-strom-io": {
       "git": "https://github.com/rowtype-yoga/purescript-yoga-connect.git",
-      "ref": "v0.5.2",
+      "ref": "v0.5.3",
       "subdir": "packages/yoga-strom-io",
       "dependencies": [
         "arrays",
