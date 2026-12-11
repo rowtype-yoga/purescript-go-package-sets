@@ -691,7 +691,7 @@
     },
     "yoga-connect-go": {
       "git": "https://github.com/rowtype-yoga/purescript-yoga-connect.git",
-      "ref": "v0.4.0",
+      "ref": "v0.5.0",
       "subdir": "packages/yoga-connect-go",
       "dependencies": [
         "arrays",
@@ -701,6 +701,7 @@
         "exceptions",
         "go-io",
         "maybe",
+        "mog",
         "newtype",
         "prelude",
         "record",
@@ -710,50 +711,12 @@
         "type-equality",
         "variant",
         "yoga-connect",
-        "yoga-go-http-om",
+        "yoga-http-mog",
         "yoga-protobuf",
         "yoga-strom-io"
       ]
     },
     "yoga-format": "1.0.0",
-    "yoga-go-http-om": {
-      "git": "https://github.com/rowtype-yoga/purescript-yoga-go-http-om.git",
-      "ref": "v0.4.1",
-      "dependencies": [
-        "aff",
-        "arrays",
-        "bifunctors",
-        "datetime",
-        "effect",
-        "either",
-        "exceptions",
-        "foldable-traversable",
-        "foreign",
-        "foreign-object",
-        "go-crypto",
-        "go-http",
-        "go-io",
-        "go-jwt",
-        "go-oauth",
-        "go-otel",
-        "maybe",
-        "newtype",
-        "now",
-        "prelude",
-        "record",
-        "refs",
-        "strings",
-        "transformers",
-        "tuples",
-        "typelevel-prelude",
-        "unsafe-coerce",
-        "variant",
-        "yoga-http-api",
-        "yoga-json",
-        "yoga-om",
-        "yoga-om-layer"
-      ]
-    },
     "yoga-http-api": "0.3.4",
     "yoga-http-mog": {
       "git": "https://github.com/rowtype-yoga/purescript-yoga-http-mog.git",
@@ -916,7 +879,7 @@
     },
     "yoga-postgres-omio": {
       "git": "https://github.com/rowtype-yoga/purescript-yoga-postgres-om.git",
-      "ref": "v0.2.0",
+      "ref": "v0.3.0",
       "subdir": "omio",
       "dependencies": [
         "either",
@@ -924,11 +887,11 @@
         "go-io",
         "heterogeneous",
         "maybe",
+        "mog",
         "ordered-collections",
         "prelude",
         "transformers",
         "variant",
-        "yoga-go-http-om",
         "yoga-json",
         "yoga-postgres",
         "yoga-postgres-io",
@@ -983,7 +946,7 @@
     },
     "yoga-strom-io": {
       "git": "https://github.com/rowtype-yoga/purescript-yoga-connect.git",
-      "ref": "v0.4.0",
+      "ref": "v0.5.0",
       "subdir": "packages/yoga-strom-io",
       "dependencies": [
         "arrays",
@@ -995,13 +958,13 @@
         "go-io",
         "integers",
         "maybe",
+        "mog",
         "numbers",
         "prelude",
         "tailrec",
         "transformers",
         "tuples",
-        "variant",
-        "yoga-go-http-om"
+        "variant"
       ]
     },
     "yoga-tree": "1.0.0",

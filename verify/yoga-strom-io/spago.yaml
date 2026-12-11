@@ -4,8 +4,8 @@ package:
     - effect
     - either
     - go-io
+    - mog
     - prelude
-    - yoga-go-http-om
     - yoga-strom-io
   run:
     main: Verify.YogaStromIO

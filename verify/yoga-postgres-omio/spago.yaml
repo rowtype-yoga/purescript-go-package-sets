@@ -4,12 +4,12 @@ package:
     - effect
     - either
     - go-io
+    - mog
     - prelude
     - variant
-    - yoga-go-http-om
     - yoga-postgres
     - yoga-postgres-io
     - yoga-postgres-omio
     - yoga-sql-types
   run:
-    main: Verify.YogaPostgresOmIO
+    main: Verify.YogaPostgresMog

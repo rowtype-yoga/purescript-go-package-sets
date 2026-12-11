@@ -21,9 +21,9 @@ import Type.Proxy (Proxy(..))
 import Yoga.Connect.Client (Connection, client, connect)
 import Yoga.Connect.Server (Host(..), Port(..), createServer, listen, reject, serve)
 import Yoga.Connect.Status (ConnectError)
-import Yoga.Go.HTTP.OmIO (OmIO, liftIO, runOmIO)
-import Yoga.OmIO.Strom (Strom)
-import Yoga.OmIO.Strom as Strom
+import Mog (Mog, liftIO, runMog)
+import Yoga.Mog.Strom (Strom)
+import Yoga.Mog.Strom as Strom
 
 main :: Effect Unit
 main = do
@@ -32,13 +32,13 @@ main = do
   launchIO_ do
     bound <- listen { host: Host "127.0.0.1", port: Port 0 } server
     connection <- connect ("http://127.0.0.1:" <> show bound.port) # liftEffect
-    outcome <- runOmIO unit (talkTo connection)
+    outcome <- runMog unit (talkTo connection)
     case outcome of
       Left failure -> log ("the client failed: " <> describe failure)
       Right _ -> log "done"
     OS.exit (ExitCode 0) # liftEffect
 
-talkTo :: Connection -> OmIO Unit (connectError :: ConnectError) Unit
+talkTo :: Connection -> Mog Unit (connectError :: ConnectError) Unit
 talkTo connection = do
   reply <- greeterClient.sayHello { name: "Ada" }
   say ("unary: " <> reply.message)
@@ -56,7 +56,7 @@ talkTo connection = do
   where
   greeterClient = client greeter connection
 
-sayHello :: forall ctx. HelloRequest -> OmIO ctx (invalidArgument :: String) HelloReply
+sayHello :: forall ctx. HelloRequest -> Mog ctx (invalidArgument :: String) HelloReply
 sayHello { name }
   | name == "" = reject @"invalidArgument" "say who you are"
   | otherwise = pure { message: "Hello, " <> name <> "!" }
@@ -64,7 +64,7 @@ sayHello { name }
 listGreetings :: forall ctx. ListRequest -> Strom ctx () Greeting
 listGreetings { name, count } = Strom.range 1 (count + 1) # map \index -> { index, text: "hi " <> name }
 
-greetEveryone :: forall ctx. Strom ctx () HelloRequest -> OmIO ctx () HelloReply
+greetEveryone :: forall ctx. Strom ctx () HelloRequest -> Mog ctx () HelloReply
 greetEveryone people = do
   names <- people # map _.name # Strom.runCollect
   pure { message: "Hello, " <> String.joinWith " and " names <> "!" }
@@ -72,7 +72,7 @@ greetEveryone people = do
 chat :: forall ctx. Strom ctx () ChatMessage -> Strom ctx () ChatMessage
 chat incoming = incoming # map \{ text } -> { from: "server", text: String.toUpper text }
 
-say :: forall ctx err. String -> OmIO ctx err Unit
+say :: forall ctx err. String -> Mog ctx err Unit
 say line = log line # liftIO
 
 describe :: Variant (exception :: Error, connectError :: ConnectError) -> String
