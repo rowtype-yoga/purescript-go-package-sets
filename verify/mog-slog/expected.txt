@@ -1,0 +1,3 @@
+level=INFO msg=started port=8080
+level=INFO msg="user registered" request=7 email=ada@example.com user=1
+level=WARN msg="login failed" request=7 email=ada@example.com

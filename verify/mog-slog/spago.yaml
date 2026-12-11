@@ -1,0 +1,13 @@
+package:
+  name: verify-mog-slog
+  dependencies:
+    - effect
+    - either
+    - go-io
+    - go-slog
+    - mog
+    - mog-slog
+    - prelude
+    - refs
+  run:
+    main: Verify.MogSlog

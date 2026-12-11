@@ -1,0 +1,15 @@
+package:
+  name: verify-yoga-http-mog
+  dependencies:
+    - aff
+    - console
+    - effect
+    - either
+    - go-http
+    - go-io
+    - prelude
+    - yoga-http-mog
+    - yoga-http-api
+    - yoga-om
+  run:
+    main: Verify.YogaHTTPMog
